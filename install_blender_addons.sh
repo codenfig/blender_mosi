@@ -43,7 +43,7 @@ curl --fail --silent --show-error --location --retry 2 --output "$motion_zip" "$
 "$blender_bin" --command extension install-file --repo user_default --enable "$motion_zip"
 
 if "$light_painter"; then
-  "$blender_bin" --command extension install --sync --enable blender_org.lightpainter
+  "$blender_bin" --online-mode --command extension install --sync --enable blender_org.lightpainter
 fi
 
 if "$rigify"; then
