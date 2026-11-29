@@ -15,3 +15,19 @@ From the repository directory, assuming Blender is installed in Applications, ru
 ```
 
 The script regenerates the scene and overwrites the starter file beside it. Keep a separate copy of any manual scene edits you want to preserve.
+
+## Install optional Blender add-ons on macOS
+
+Quit Blender and run this from the repository directory with Blender 4.2 or newer:
+
+```sh
+bash install_blender_addons.sh
+```
+
+This installs and enables Live Motion Path & Onion Skin from a pinned GitHub revision. To also install Light Painter and enable bundled Rigify, run:
+
+```sh
+bash install_blender_addons.sh --light-painter --rigify
+```
+
+Use `BLENDER_BIN` to point to the Blender executable if it is installed outside the default Applications path. Reopen Blender and check Preferences → Add-ons.
