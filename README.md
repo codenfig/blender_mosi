@@ -32,13 +32,13 @@ bash install_blender_addons.sh --light-painter --rigify
 
 Use `BLENDER_BIN` to point to the Blender executable if it is installed outside the default Applications path. Reopen Blender and check Preferences → Add-ons.
 
-To also install Bone Dynamics for spring motion on armatures and Sapling Tree Gen for trees and shrubs, use:
+To also install Bone Dynamics for spring motion on armatures plus Sapling Tree Gen for trees and shrubs and A.N.T. Landscape for terrain, use:
 
 ```sh
 bash install_blender_addons.sh --rigify --physics --nature
 ```
 
-Bone Dynamics requires an armature to simulate a character part. After installing Sapling, use Add → Curve → Sapling Tree Gen. Blender Extensions supplies the Sapling package for the installed Blender version.
+Bone Dynamics requires an armature to simulate a character part. After installing Sapling, use Add → Curve → Sapling Tree Gen. Use Add → Mesh → Landscape to create terrain. Blender Extensions supplies the packages for the installed Blender version. To install the nature tools without the physics tools, run `bash install_blender_addons.sh --nature`.
 
 For dance retargeting and human character creation, run:
 
