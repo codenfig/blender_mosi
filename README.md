@@ -47,3 +47,9 @@ bash install_blender_addons.sh --rigify --dance --characters
 ```
 
 Rokoko Studio Live transfers existing animation between compatible skeletal rigs. Mosi's current scene needs a fitted armature before retargeting. MPFB creates human characters and is optional for the mosquito scene.
+
+### Automatic dance loop and BPM effects
+
+1. Open the starter scene and use File → Save As to make a separate dance project.
+2. In Scripting, open `make_mosi_dance.py` and click Run Script. This replaces the mango shot's character and prop motion and updates the frame range in the open copy. Change `BPM` in the script before running to match your song's tempo.
+3. From the repository directory, run `bash install_blender_addons.sh --auto-dance` if you also want Beat Flipper Driver for BPM-based effects. The Mosi dance loop runs without that extension.
