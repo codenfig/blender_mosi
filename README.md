@@ -1,10 +1,10 @@
 # Mosi and the Giant Mango
 
-A 15-second vertical Blender starter scene for Little Wonders. It includes an editable 3D mosquito character, a rolling mango, a garden, lighting, and timeline markers.
+A 15-second vertical Blender scene for Little Wonders. Mosi braces against the mango, catches a ride, and lands by his burrow. The scene includes hand contact, planted feet, wingbeats, and a roll linked to the mango's travel distance.
 
 ## Open on a Mac
 
-Clone the repository and open `Mosi_Animation_Starter.blend` in Blender. The project was built with Blender 4.3.2 and requires no add-ons. Press Space over the 3D Viewport to preview. Use Render → Render Animation to export a 1080 × 1920 H.264 MP4 beside the project.
+Open `Mosi_Animation_Starter.blend` in Blender. It was built with Blender 4.3.2 and requires no add-ons. Press Space over the 3D Viewport to preview, or use the timeline markers to jump between beats. Use Render → Render Animation to export a 1080 × 1920 H.264 MP4 beside the project. There is no embedded soundtrack.
 
 ## Rebuild from source
 
@@ -14,4 +14,4 @@ From the repository directory, assuming Blender is installed in Applications, ru
 /Applications/Blender.app/Contents/MacOS/Blender --background --python-exit-code 1 --python build_mosi_starter.py
 ```
 
-The script regenerates the starter scene from scratch and replaces the starter file beside the script. Use a separate working copy for manual edits you want to keep. The scene contains basic transform animation and has no soundtrack.
+The script regenerates the scene and overwrites the starter file beside it. Keep a separate copy of any manual scene edits you want to preserve.
