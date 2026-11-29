@@ -3,7 +3,7 @@ set -euo pipefail
 
 usage() {
   cat <<'EOF'
-Usage: bash install_blender_addons.sh [--light-painter] [--rigify] [--physics] [--nature] [--dance] [--characters]
+Usage: bash install_blender_addons.sh [--light-painter] [--rigify] [--physics] [--nature] [--dance] [--auto-dance] [--characters]
 
 Installs Live Motion Path & Onion Skin from a pinned GitHub revision.
 --light-painter  Also install Light Painter from Blender Extensions.
@@ -11,6 +11,7 @@ Installs Live Motion Path & Onion Skin from a pinned GitHub revision.
 --physics        Also install Bone Dynamics for spring physics on armatures.
 --nature         Also install Sapling Tree Gen from Blender Extensions.
 --dance          Also install Rokoko Studio Live for motion retargeting.
+--auto-dance     Also install Beat Flipper Driver for BPM-driven effects.
 --characters     Also install MPFB for human character creation.
 
 Quit Blender before running. Start it again after installation.
@@ -23,6 +24,7 @@ rigify=false
 physics=false
 nature=false
 dance=false
+auto_dance=false
 characters=false
 for option in "$@"; do
   case "$option" in
@@ -31,6 +33,7 @@ for option in "$@"; do
     --physics) physics=true ;;
     --nature) nature=true ;;
     --dance) dance=true ;;
+    --auto-dance) auto_dance=true ;;
     --characters) characters=true ;;
     -h|--help) usage; exit 0 ;;
     *) printf 'Unknown option: %s\n' "$option" >&2; usage >&2; exit 2 ;;
@@ -65,6 +68,14 @@ fi
 if "$rigify"; then
   "$blender_bin" --background --python-exit-code 1 --python-expr \
     'import bpy; from addon_utils import enable; assert enable("rigify", default_set=True) is not None, "Rigify could not be enabled"; bpy.ops.wm.save_userpref()'
+fi
+
+if "$auto_dance"; then
+  beat_zip="$work_dir/beat_flipper_driver.zip"
+  beat_revision='220304c94289c2120c623e315c01af4f825ff0d5'
+  beat_url="https://raw.githubusercontent.com/hsaito/blender-beat-flipper/$beat_revision/beat_flipper_driver.zip"
+  curl --fail --silent --show-error --location --retry 2 --output "$beat_zip" "$beat_url"
+  "$blender_bin" --command extension install-file --repo user_default --enable "$beat_zip"
 fi
 
 if "$dance"; then
