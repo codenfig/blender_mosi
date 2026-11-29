@@ -9,7 +9,7 @@ Installs Live Motion Path & Onion Skin from a pinned GitHub revision.
 --light-painter  Also install Light Painter from Blender Extensions.
 --rigify         Also enable Blender's bundled Rigify add-on.
 --physics        Also install Bone Dynamics for spring physics on armatures.
---nature         Also install Sapling Tree Gen from Blender Extensions.
+--nature         Also install Sapling Tree Gen and A.N.T. Landscape.
 --dance          Also install Rokoko Studio Live for motion retargeting.
 --auto-dance     Also install Beat Flipper Driver for BPM-driven effects.
 --characters     Also install MPFB for human character creation.
@@ -101,7 +101,7 @@ bpy.ops.wm.save_userpref()
 fi
 
 packages=()
-if "$nature"; then packages+=(blender_org.sapling_tree_gen); fi
+if "$nature"; then packages+=(blender_org.sapling_tree_gen blender_org.antlandscape); fi
 if "$light_painter"; then packages+=(blender_org.lightpainter); fi
 if "$characters"; then packages+=(blender_org.mpfb); fi
 if "$nature" || "$light_painter" || "$characters"; then
