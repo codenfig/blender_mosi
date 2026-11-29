@@ -39,3 +39,11 @@ bash install_blender_addons.sh --rigify --physics --nature
 ```
 
 Bone Dynamics requires an armature to simulate a character part. After installing Sapling, use Add → Curve → Sapling Tree Gen. Blender Extensions supplies the Sapling package for the installed Blender version.
+
+For dance retargeting and human character creation, run:
+
+```sh
+bash install_blender_addons.sh --rigify --dance --characters
+```
+
+Rokoko Studio Live transfers existing animation between compatible skeletal rigs. Mosi's current scene needs a fitted armature before retargeting. MPFB creates human characters and is optional for the mosquito scene.
