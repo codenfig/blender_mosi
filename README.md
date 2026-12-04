@@ -23,7 +23,7 @@ Close Blender, then run:
 
 ```sh
 bash install_downloads.sh
-````
+```
 
 The installer uses Blender 4.2 or later. It looks in `~/Downloads` for the Cleaning Blender File extension, Auto Dance Camera add-on, Procedural Road and Superhero Fabric files, the Auto Rig Pro A/T-pose library, the Underwater Caustics Blender file, and the Octane plant archive. It reports missing files and partial downloads while continuing with the files it can use. The A/T-pose library requires an enabled Auto-Rig Pro installation. The Octane plant materials require Octane.
 
