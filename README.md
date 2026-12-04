@@ -16,3 +16,15 @@ Pass an alternate Blender executable as the first argument if Blender is install
 - Use Follow Path for camera travel, then [Camera Shakify](https://extensions.blender.org/add-ons/camera-shakify/) for subtle handheld motion.
 
 The script installs MPFB and Camera Shakify. The physics tools and Follow Path are built into Blender.
+
+## Install add-ons and assets from Downloads
+
+Close Blender, then run:
+
+```sh
+bash install_downloads.sh
+````
+
+The installer uses Blender 4.2 or later. It looks in `~/Downloads` for the Cleaning Blender File extension, Auto Dance Camera add-on, Procedural Road and Superhero Fabric files, the Auto Rig Pro A/T-pose library, the Underwater Caustics Blender file, and the Octane plant archive. It reports missing files and partial downloads while continuing with the files it can use. The A/T-pose library requires an enabled Auto-Rig Pro installation. The Octane plant materials require Octane.
+
+Pass a different downloads folder as the first argument or set `BLENDER_BIN` to point to a different Blender executable. Find the installed road and fabric materials under **Countryside Assets** in the Asset Browser. The downloads remain on your computer.
