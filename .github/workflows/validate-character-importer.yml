@@ -1,0 +1,24 @@
+name: Validate Blender character importer
+on:
+  push:
+    paths:
+      - replace_village_characters.py
+      - run_character_replacement.sh
+      - .github/workflows/validate-character-importer.yml
+  pull_request:
+    paths:
+      - replace_village_characters.py
+      - run_character_replacement.sh
+      - .github/workflows/validate-character-importer.yml
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check Python syntax
+        run: python -m py_compile replace_village_characters.py
+      - name: Check shell syntax
+        run: bash -n run_character_replacement.sh
