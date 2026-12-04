@@ -16,3 +16,7 @@ Pass an alternate Blender executable as the first argument if Blender is install
 - Use Follow Path for camera travel, then [Camera Shakify](https://extensions.blender.org/add-ons/camera-shakify/) for subtle handheld motion.
 
 The script installs MPFB and Camera Shakify. The physics tools and Follow Path are built into Blender.
+
+## Replace low-poly villagers with supplied 3D models
+
+Use the new [character replacement guide](CHARACTER_REPLACEMENT.md) to add the eight supplied FBX/GLB/OBJ characters to all five Tanzanian village scenes. The Blender batch runner produces separate character-enhanced .blend files, keeps the originals intact, and removes recognized low-poly characters from the rendered output. The third-party model ZIPs must be supplied locally.
