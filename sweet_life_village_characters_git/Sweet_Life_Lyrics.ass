@@ -1,0 +1,118 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Lyrics,DejaVu Sans,51,&H0055DFFF,&H00FFFFFF,&H000F1323,&H70100C19,-1,0,0,0,100,100,0,0,1,3.4,1.8,2,54,54,80,1
+Style: Panel,DejaVu Sans,50,&H33201A26,&H33201A26,&H55517A92,&H00000000,0,0,0,0,100,100,0,0,1,1.75,0,7,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:17.62,0:00:20.88,Panel,,0,0,0,,{\an7\pos(292,960)\fad(70,70)\p1}m 24 0 l 1312 0 b 1326 0 1336 10 1336 24 l 1336 52 b 1336 66 1326 76 1312 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:17.62,0:00:20.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf32}You {\kf25}tie {\kf38}your {\kf54}shoes, {\kf28}I’m {\kf61}waiting {\kf23}by {\kf29}the {\kf35}door
+Dialogue: 0,0:00:20.88,0:00:24.38,Panel,,0,0,0,,{\an7\pos(229,960)\fad(70,70)\p1}m 24 0 l 1438 0 b 1452 0 1462 10 1462 24 l 1462 52 b 1462 66 1452 76 1438 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:20.88,0:00:24.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf15}A {\kf39}little {\kf47}brave {\kf48}smile, {\kf39}then {\kf45}we’re {\kf53}asking {\kf26}for {\kf38}more
+Dialogue: 0,0:00:24.62,0:00:27.62,Panel,,0,0,0,,{\an7\pos(378,960)\fad(70,70)\p1}m 24 0 l 1140 0 b 1154 0 1164 10 1164 24 l 1164 52 b 1164 66 1154 76 1140 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:24.62,0:00:27.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf41}Your {\kf30}old {\kf40}blue {\kf59}jacket, {\kf30}my {\kf31}red {\kf37}hair {\kf32}tied
+Dialogue: 0,0:00:27.88,0:00:31.88,Panel,,0,0,0,,{\an7\pos(196,960)\fad(70,70)\p1}m 24 0 l 1504 0 b 1518 0 1528 10 1528 24 l 1528 52 b 1528 66 1518 76 1504 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:27.88,0:00:31.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf30}We {\kf40}take {\kf31}the {\kf40}long {\kf30}hill {\kf40}with {\kf32}the {\kf52}whole {\kf45}town {\kf60}outside
+Dialogue: 0,0:00:31.88,0:00:35.88,Panel,,0,0,0,,{\an7\pos(313,960)\fad(70,70)\p1}m 24 0 l 1270 0 b 1284 0 1294 10 1294 24 l 1294 52 b 1294 66 1284 76 1270 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:31.88,0:00:35.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf41}You {\kf43}say, {\kf65}“Keep {\kf78}going,” {\kf12}I {\kf66}laugh, {\kf52}“You {\kf43}too”
+Dialogue: 0,0:00:36.12,0:00:39.12,Panel,,0,0,0,,{\an7\pos(435,960)\fad(70,70)\p1}m 24 0 l 1026 0 b 1040 0 1050 10 1050 24 l 1050 52 b 1050 66 1040 76 1026 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:36.12,0:00:39.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf56}Every {\kf54}small {\kf45}step {\kf49}feels {\kf59}brand {\kf37}new
+Dialogue: 0,0:00:39.12,0:00:42.62,Panel,,0,0,0,,{\an7\pos(217,960)\fad(70,70)\p1}m 24 0 l 1462 0 b 1476 0 1486 10 1486 24 l 1486 52 b 1486 66 1476 76 1462 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:39.12,0:00:42.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf46}When {\kf28}the {\kf38}road {\kf36}gets {\kf49}steep, {\kf10}I {\kf45}reach {\kf25}for {\kf37}your {\kf36}hand
+Dialogue: 0,0:00:42.88,0:00:47.12,Panel,,0,0,0,,{\an7\pos(201,960)\fad(70,70)\p1}m 24 0 l 1494 0 b 1508 0 1518 10 1518 24 l 1518 52 b 1518 66 1508 76 1494 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:42.88,0:00:47.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf32}We {\kf51}make {\kf35}our {\kf40}own {\kf74}rhythm, {\kf29}we {\kf52}make {\kf34}our {\kf41}own {\kf37}plan
+Dialogue: 0,0:00:47.12,0:00:51.38,Panel,,0,0,0,,{\an7\pos(261,960)\fad(70,70)\p1}m 24 0 l 1374 0 b 1388 0 1398 10 1398 24 l 1398 52 b 1398 66 1388 76 1374 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:47.12,0:00:51.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf43}One {\kf75}breath, {\kf40}one {\kf55}beat, {\kf30}let {\kf37}the {\kf61}doubt {\kf36}fall {\kf48}away
+Dialogue: 0,0:00:51.38,0:00:54.38,Panel,,0,0,0,,{\an7\pos(399,960)\fad(70,70)\p1}m 24 0 l 1098 0 b 1112 0 1122 10 1122 24 l 1122 52 b 1122 66 1112 76 1098 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:51.38,0:00:54.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf35}You {\kf37}and {\kf36}me, {\kf67}getting {\kf78}stronger {\kf47}today
+Dialogue: 0,0:00:54.62,0:00:57.88,Panel,,0,0,0,,{\an7\pos(362,960)\fad(70,70)\p1}m 24 0 l 1172 0 b 1186 0 1196 10 1196 24 l 1196 52 b 1196 66 1186 76 1172 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:54.62,0:00:57.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf58}Sweet {\kf38}life, {\kf50}come {\kf37}and {\kf49}carry {\kf25}us {\kf68}through
+Dialogue: 0,0:00:58.12,0:01:01.62,Panel,,0,0,0,,{\an7\pos(445,960)\fad(70,70)\p1}m 24 0 l 1006 0 b 1020 0 1030 10 1030 24 l 1030 52 b 1030 66 1020 76 1006 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:00:58.12,0:01:01.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf67}Every {\kf53}mile {\kf59}feels {\kf78}lighter {\kf54}with {\kf39}you
+Dialogue: 0,0:01:01.62,0:01:05.12,Panel,,0,0,0,,{\an7\pos(412,960)\fad(70,70)\p1}m 24 0 l 1072 0 b 1086 0 1096 10 1096 24 l 1096 52 b 1096 66 1086 76 1072 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:01.62,0:01:05.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf63}Heart {\kf27}to {\kf67}heart, {\kf35}we {\kf50}rise, {\kf35}we {\kf73}believe
+Dialogue: 0,0:01:05.38,0:01:08.88,Panel,,0,0,0,,{\an7\pos(486,909)\fad(70,70)\p1}m 24 0 l 924 0 b 938 0 948 10 948 24 l 948 103 b 948 117 938 127 924 127 l 24 127 b 10 127 0 117 0 103 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:05.38,0:01:08.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf47}There’s {\kf11}a {\kf31}little {\kf34}more {\kf54}strength \N{\kf30}than {\kf20}we {\kf35}knew {\kf20}we {\kf35}could {\kf33}reach
+Dialogue: 0,0:01:09.12,0:01:12.62,Panel,,0,0,0,,{\an7\pos(410,960)\fad(70,70)\p1}m 24 0 l 1076 0 b 1090 0 1100 10 1100 24 l 1100 52 b 1100 66 1090 76 1076 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:09.12,0:01:12.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf68}Sweet {\kf45}life, {\kf33}let {\kf39}the {\kf56}good {\kf53}days {\kf56}begin
+Dialogue: 0,0:01:12.88,0:01:15.88,Panel,,0,0,0,,{\an7\pos(388,960)\fad(70,70)\p1}m 24 0 l 1120 0 b 1134 0 1144 10 1144 24 l 1144 52 b 1144 66 1134 76 1120 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:12.88,0:01:15.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf52}When {\kf10}I {\kf78}stumble, {\kf35}you {\kf36}pull {\kf30}me {\kf44}back {\kf15}in
+Dialogue: 0,0:01:16.12,0:01:19.62,Panel,,0,0,0,,{\an7\pos(319,960)\fad(70,70)\p1}m 24 0 l 1258 0 b 1272 0 1282 10 1282 24 l 1282 52 b 1282 66 1272 76 1258 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:16.12,0:01:19.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf42}Side {\kf26}by {\kf46}side, {\kf42}with {\kf34}our {\kf40}feet {\kf26}on {\kf33}the {\kf61}ground
+Dialogue: 0,0:01:19.62,0:01:22.88,Panel,,0,0,0,,{\an7\pos(355,960)\fad(70,70)\p1}m 24 0 l 1186 0 b 1200 0 1210 10 1210 24 l 1210 52 b 1210 66 1200 76 1186 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:19.62,0:01:22.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf31}We {\kf46}keep {\kf72}moving, {\kf29}we {\kf46}keep {\kf66}moving {\kf35}now
+Dialogue: 0,0:01:22.88,0:01:26.38,Panel,,0,0,0,,{\an7\pos(355,960)\fad(70,70)\p1}m 24 0 l 1186 0 b 1200 0 1210 10 1210 24 l 1210 52 b 1210 66 1200 76 1186 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:22.88,0:01:26.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf34}We {\kf48}keep {\kf79}moving, {\kf31}we {\kf49}keep {\kf72}moving {\kf37}now
+Dialogue: 0,0:01:26.38,0:01:28.62,Panel,,0,0,0,,{\an7\pos(355,960)\fad(70,70)\p1}m 24 0 l 1186 0 b 1200 0 1210 10 1210 24 l 1210 52 b 1210 66 1200 76 1186 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:26.38,0:01:28.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf22}We {\kf31}keep {\kf50}moving, {\kf20}we {\kf32}keep {\kf46}moving {\kf24}now
+Dialogue: 0,0:01:38.12,0:01:41.62,Panel,,0,0,0,,{\an7\pos(383,960)\fad(70,70)\p1}m 24 0 l 1130 0 b 1144 0 1154 10 1154 24 l 1154 52 b 1154 66 1144 76 1130 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:38.12,0:01:41.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf40}You {\kf56}bring {\kf46}cold {\kf64}water, {\kf12}I {\kf56}bring {\kf38}the {\kf38}grin
+Dialogue: 0,0:01:41.62,0:01:45.12,Panel,,0,0,0,,{\an7\pos(345,960)\fad(70,70)\p1}m 24 0 l 1206 0 b 1220 0 1230 10 1230 24 l 1230 52 b 1230 66 1220 76 1206 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:41.62,0:01:45.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf58}Count {\kf55}every {\kf33}hill {\kf37}like {\kf16}a {\kf53}place {\kf30}we {\kf37}can {\kf31}win
+Dialogue: 0,0:01:45.38,0:01:48.88,Panel,,0,0,0,,{\an7\pos(222,960)\fad(70,70)\p1}m 24 0 l 1452 0 b 1466 0 1476 10 1476 24 l 1476 52 b 1476 66 1466 76 1452 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:45.38,0:01:48.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf55}Rumba {\kf18}in {\kf29}the {\kf59}kitchen {\kf43}when {\kf29}the {\kf64}workout {\kf17}is {\kf36}done
+Dialogue: 0,0:01:49.12,0:01:52.62,Panel,,0,0,0,,{\an7\pos(203,960)\fad(70,70)\p1}m 24 0 l 1490 0 b 1504 0 1514 10 1514 24 l 1514 52 b 1514 66 1504 76 1490 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:49.12,0:01:52.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf30}You {\kf34}spin {\kf26}me {\kf55}around {\kf23}till {\kf44}we’re {\kf37}both {\kf71}laughing, {\kf30}love
+Dialogue: 0,0:01:52.62,0:01:56.12,Panel,,0,0,0,,{\an7\pos(382,960)\fad(70,70)\p1}m 24 0 l 1132 0 b 1146 0 1156 10 1156 24 l 1156 52 b 1156 66 1146 76 1132 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:52.62,0:01:56.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf32}No {\kf74}perfect {\kf57}pace, {\kf29}no {\kf101}finish-line {\kf57}crown
+Dialogue: 0,0:01:56.38,0:01:59.88,Panel,,0,0,0,,{\an7\pos(193,960)\fad(70,70)\p1}m 24 0 l 1510 0 b 1524 0 1534 10 1534 24 l 1534 52 b 1534 66 1524 76 1510 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:01:56.38,0:01:59.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf31}Just {\kf36}your {\kf43}warm {\kf66}shoulder {\kf42}when {\kf27}the {\kf30}sun {\kf37}goes {\kf38}down
+Dialogue: 0,0:02:00.12,0:02:03.12,Panel,,0,0,0,,{\an7\pos(287,960)\fad(70,70)\p1}m 24 0 l 1322 0 b 1336 0 1346 10 1346 24 l 1346 52 b 1346 66 1336 76 1322 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:00.12,0:02:03.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf47}We’ve {\kf27}got {\kf12}a {\kf60}promise {\kf45}that’s {\kf50}simple {\kf30}and {\kf29}true
+Dialogue: 0,0:02:03.38,0:02:07.88,Panel,,0,0,0,,{\an7\pos(245,960)\fad(70,70)\p1}m 24 0 l 1406 0 b 1420 0 1430 10 1430 24 l 1430 52 b 1430 66 1420 76 1406 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:03.38,0:02:07.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf31}I’ll {\kf52}keep {\kf87}showing {\kf37}up, {\kf42}and {\kf31}I’ll {\kf56}show {\kf31}up {\kf48}with {\kf35}you
+Dialogue: 0,0:02:08.12,0:02:12.12,Panel,,0,0,0,,{\an7\pos(261,960)\fad(70,70)\p1}m 24 0 l 1374 0 b 1388 0 1398 10 1398 24 l 1398 52 b 1398 66 1388 76 1374 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:08.12,0:02:12.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf41}One {\kf70}breath, {\kf38}one {\kf51}beat, {\kf29}let {\kf35}the {\kf57}doubt {\kf34}fall {\kf45}away
+Dialogue: 0,0:02:12.12,0:02:15.12,Panel,,0,0,0,,{\an7\pos(399,960)\fad(70,70)\p1}m 24 0 l 1098 0 b 1112 0 1122 10 1122 24 l 1122 52 b 1122 66 1112 76 1098 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:12.12,0:02:15.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf35}You {\kf37}and {\kf36}me, {\kf67}getting {\kf78}stronger {\kf47}today
+Dialogue: 0,0:02:15.38,0:02:18.88,Panel,,0,0,0,,{\an7\pos(362,960)\fad(70,70)\p1}m 24 0 l 1172 0 b 1186 0 1196 10 1196 24 l 1196 52 b 1196 66 1186 76 1172 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:15.38,0:02:18.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf62}Sweet {\kf41}life, {\kf54}come {\kf40}and {\kf53}carry {\kf27}us {\kf73}through
+Dialogue: 0,0:02:19.12,0:02:22.38,Panel,,0,0,0,,{\an7\pos(445,960)\fad(70,70)\p1}m 24 0 l 1006 0 b 1020 0 1030 10 1030 24 l 1030 52 b 1030 66 1020 76 1006 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:19.12,0:02:22.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf62}Every {\kf49}mile {\kf55}feels {\kf73}lighter {\kf50}with {\kf36}you
+Dialogue: 0,0:02:22.62,0:02:26.12,Panel,,0,0,0,,{\an7\pos(412,960)\fad(70,70)\p1}m 24 0 l 1072 0 b 1086 0 1096 10 1096 24 l 1096 52 b 1096 66 1086 76 1072 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:22.62,0:02:26.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf63}Heart {\kf27}to {\kf67}heart, {\kf35}we {\kf50}rise, {\kf35}we {\kf73}believe
+Dialogue: 0,0:02:26.12,0:02:29.38,Panel,,0,0,0,,{\an7\pos(486,909)\fad(70,70)\p1}m 24 0 l 924 0 b 938 0 948 10 948 24 l 948 103 b 948 117 938 127 924 127 l 24 127 b 10 127 0 117 0 103 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:26.12,0:02:29.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf44}There’s {\kf10}a {\kf29}little {\kf31}more {\kf50}strength \N{\kf28}than {\kf19}we {\kf32}knew {\kf19}we {\kf33}could {\kf30}reach
+Dialogue: 0,0:02:29.62,0:02:33.12,Panel,,0,0,0,,{\an7\pos(410,960)\fad(70,70)\p1}m 24 0 l 1076 0 b 1090 0 1100 10 1100 24 l 1100 52 b 1100 66 1090 76 1076 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:29.62,0:02:33.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf68}Sweet {\kf45}life, {\kf33}let {\kf39}the {\kf56}good {\kf53}days {\kf56}begin
+Dialogue: 0,0:02:33.12,0:02:36.38,Panel,,0,0,0,,{\an7\pos(388,960)\fad(70,70)\p1}m 24 0 l 1120 0 b 1134 0 1144 10 1144 24 l 1144 52 b 1144 66 1134 76 1120 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:33.12,0:02:36.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf56}When {\kf12}I {\kf83}stumble, {\kf38}you {\kf39}pull {\kf33}me {\kf47}back {\kf17}in
+Dialogue: 0,0:02:36.62,0:02:40.12,Panel,,0,0,0,,{\an7\pos(319,960)\fad(70,70)\p1}m 24 0 l 1258 0 b 1272 0 1282 10 1282 24 l 1282 52 b 1282 66 1272 76 1258 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:36.62,0:02:40.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf42}Side {\kf26}by {\kf46}side, {\kf42}with {\kf34}our {\kf40}feet {\kf26}on {\kf33}the {\kf61}ground
+Dialogue: 0,0:02:40.12,0:02:43.12,Panel,,0,0,0,,{\an7\pos(355,960)\fad(70,70)\p1}m 24 0 l 1186 0 b 1200 0 1210 10 1210 24 l 1210 52 b 1210 66 1200 76 1186 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:40.12,0:02:43.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf29}We {\kf42}keep {\kf67}moving, {\kf26}we {\kf42}keep {\kf62}moving {\kf32}now
+Dialogue: 0,0:02:43.38,0:02:46.88,Panel,,0,0,0,,{\an7\pos(265,960)\fad(70,70)\p1}m 24 0 l 1366 0 b 1380 0 1390 10 1390 24 l 1390 52 b 1390 66 1380 76 1366 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:43.38,0:02:46.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf49}When {\kf31}the {\kf69}morning {\kf43}feels {\kf55}heavy, {\kf32}call {\kf28}my {\kf43}name
+Dialogue: 0,0:02:47.12,0:02:51.12,Panel,,0,0,0,,{\an7\pos(369,960)\fad(70,70)\p1}m 24 0 l 1158 0 b 1172 0 1182 10 1182 24 l 1182 52 b 1182 66 1172 76 1158 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:47.12,0:02:51.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf59}We’ll {\kf48}find {\kf42}our {\kf63}pace, {\kf57}we’ll {\kf47}find {\kf42}our {\kf42}way
+Dialogue: 0,0:02:51.12,0:02:54.62,Panel,,0,0,0,,{\an7\pos(488,960)\fad(70,70)\p1}m 24 0 l 920 0 b 934 0 944 10 944 24 l 944 52 b 944 66 934 76 920 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:51.12,0:02:54.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf74}Every {\kf63}little {\kf82}effort, {\kf74}every {\kf57}start
+Dialogue: 0,0:02:54.88,0:02:58.88,Panel,,0,0,0,,{\an7\pos(362,960)\fad(70,70)\p1}m 24 0 l 1172 0 b 1186 0 1196 10 1196 24 l 1196 52 b 1196 66 1186 76 1172 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:54.88,0:02:58.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf71}Builds {\kf19}a {\kf96}stronger {\kf64}body, {\kf19}a {\kf75}braver {\kf56}heart
+Dialogue: 0,0:02:58.88,0:03:02.62,Panel,,0,0,0,,{\an7\pos(362,960)\fad(70,70)\p1}m 24 0 l 1172 0 b 1186 0 1196 10 1196 24 l 1196 52 b 1196 66 1186 76 1172 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:02:58.88,0:03:02.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf67}Sweet {\kf43}life, {\kf59}come {\kf42}and {\kf57}carry {\kf29}us {\kf78}through
+Dialogue: 0,0:03:02.62,0:03:06.12,Panel,,0,0,0,,{\an7\pos(445,960)\fad(70,70)\p1}m 24 0 l 1006 0 b 1020 0 1030 10 1030 24 l 1030 52 b 1030 66 1020 76 1006 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:02.62,0:03:06.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf67}Every {\kf53}mile {\kf59}feels {\kf78}lighter {\kf54}with {\kf39}you
+Dialogue: 0,0:03:06.38,0:03:09.88,Panel,,0,0,0,,{\an7\pos(412,960)\fad(70,70)\p1}m 24 0 l 1072 0 b 1086 0 1096 10 1096 24 l 1096 52 b 1096 66 1086 76 1072 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:06.38,0:03:09.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf63}Heart {\kf27}to {\kf67}heart, {\kf35}we {\kf50}rise, {\kf35}we {\kf73}believe
+Dialogue: 0,0:03:09.88,0:03:13.38,Panel,,0,0,0,,{\an7\pos(486,909)\fad(70,70)\p1}m 24 0 l 924 0 b 938 0 948 10 948 24 l 948 103 b 948 117 938 127 924 127 l 24 127 b 10 127 0 117 0 103 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:09.88,0:03:13.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf47}There’s {\kf11}a {\kf31}little {\kf34}more {\kf54}strength \N{\kf30}than {\kf20}we {\kf35}knew {\kf20}we {\kf35}could {\kf33}reach
+Dialogue: 0,0:03:13.38,0:03:16.88,Panel,,0,0,0,,{\an7\pos(410,960)\fad(70,70)\p1}m 24 0 l 1076 0 b 1090 0 1100 10 1100 24 l 1100 52 b 1100 66 1090 76 1076 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:13.38,0:03:16.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf68}Sweet {\kf45}life, {\kf33}let {\kf39}the {\kf56}good {\kf53}days {\kf56}begin
+Dialogue: 0,0:03:17.12,0:03:20.12,Panel,,0,0,0,,{\an7\pos(388,960)\fad(70,70)\p1}m 24 0 l 1120 0 b 1134 0 1144 10 1144 24 l 1144 52 b 1144 66 1134 76 1120 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:17.12,0:03:20.12,Lyrics,,0,0,0,,{\fad(70,70)}{\kf52}When {\kf10}I {\kf78}stumble, {\kf35}you {\kf36}pull {\kf30}me {\kf44}back {\kf15}in
+Dialogue: 0,0:03:20.38,0:03:23.88,Panel,,0,0,0,,{\an7\pos(319,960)\fad(70,70)\p1}m 24 0 l 1258 0 b 1272 0 1282 10 1282 24 l 1282 52 b 1282 66 1272 76 1258 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:20.38,0:03:23.88,Lyrics,,0,0,0,,{\fad(70,70)}{\kf42}Side {\kf26}by {\kf46}side, {\kf42}with {\kf34}our {\kf40}feet {\kf26}on {\kf33}the {\kf61}ground
+Dialogue: 0,0:03:23.88,0:03:28.62,Panel,,0,0,0,,{\an7\pos(355,960)\fad(70,70)\p1}m 24 0 l 1186 0 b 1200 0 1210 10 1210 24 l 1210 52 b 1210 66 1200 76 1186 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:23.88,0:03:28.62,Lyrics,,0,0,0,,{\fad(70,70)}{\kf45}We {\kf67}keep {\kf106}moving, {\kf42}we {\kf67}keep {\kf98}moving {\kf50}now
+Dialogue: 0,0:03:28.88,0:03:33.38,Panel,,0,0,0,,{\an7\pos(464,960)\fad(70,70)\p1}m 24 0 l 968 0 b 982 0 992 10 992 24 l 992 52 b 992 66 982 76 968 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:28.88,0:03:33.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf61}You {\kf63}and {\kf62}me, {\kf62}one {\kf72}step {\kf39}at {\kf26}a {\kf65}time
+Dialogue: 0,0:03:33.38,0:03:37.38,Panel,,0,0,0,,{\an7\pos(489,960)\fad(70,70)\p1}m 24 0 l 918 0 b 932 0 942 10 942 24 l 942 52 b 942 66 932 76 918 76 l 24 76 b 10 76 0 66 0 52 l 0 24 b 0 10 10 0 24 0
+Dialogue: 1,0:03:33.38,0:03:37.38,Lyrics,,0,0,0,,{\fad(70,70)}{\kf92}Sweet {\kf61}life, {\kf70}your {\kf76}hand {\kf34}in {\kf67}mine
